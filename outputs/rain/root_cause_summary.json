@@ -1,0 +1,12 @@
+{
+  "tasks": 124,
+  "feasible": 0,
+  "nominal_dry_starts": 95,
+  "rain_alone_over_budget": 124,
+  "nominal_dry_but_scenario_rain_over_budget": 95,
+  "dry_start_rain_probability_range": [
+    0.1328125,
+    0.2890625
+  ],
+  "dry_start_wet_next_hour": 7
+}

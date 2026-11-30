@@ -1,0 +1,13 @@
+﻿policy,sign,unsafe,action,changed,feasible,exceedance
+always,-1,False,recompute,True,True,0.0
+stable,-1,False,keep,False,True,0.0
+always,1,False,recompute,True,True,0.0
+stable,1,False,keep,False,True,0.0
+always,-1,False,recompute,True,True,0.0
+stable,-1,False,keep,False,True,0.0
+always,1,False,recompute,True,True,0.0
+stable,1,False,keep,False,True,0.0
+always,-1,False,recompute,True,True,0.0
+stable,-1,False,keep,False,True,0.0
+always,1,True,recompute,False,True,0.0
+stable,1,True,global,True,True,0.0

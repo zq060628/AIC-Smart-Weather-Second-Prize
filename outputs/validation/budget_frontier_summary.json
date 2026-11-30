@@ -1,0 +1,20 @@
+[
+  {
+    "budget": 0.05,
+    "tasks": 248,
+    "completed": 108,
+    "reference_exceeded": 4
+  },
+  {
+    "budget": 0.2,
+    "tasks": 248,
+    "completed": 182,
+    "reference_exceeded": 6
+  },
+  {
+    "budget": 0.3,
+    "tasks": 248,
+    "completed": 194,
+    "reference_exceeded": 6
+  }
+]

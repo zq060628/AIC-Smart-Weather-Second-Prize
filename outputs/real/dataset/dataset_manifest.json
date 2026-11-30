@@ -1,0 +1,227 @@
+{
+  "dataset_version": "real_hangzhou_mvp_v1",
+  "created_at": "2026-10-07T02:23:00.986552+00:00",
+  "region": {
+    "name": "Hangzhou public validation box",
+    "geographic_bbox": {
+      "south": 30.205,
+      "west": 120.098,
+      "north": 30.295,
+      "east": 120.202
+    },
+    "center": {
+      "latitude": 30.25,
+      "longitude": 120.15
+    },
+    "weather_sampling_shape": [
+      3,
+      3
+    ],
+    "route_grid": {
+      "rows": 21,
+      "cols": 21,
+      "cell_size_m": 500
+    }
+  },
+  "mission": {
+    "route_id": "Route-A",
+    "label": "simulated mission endpoints",
+    "start_point": {
+      "latitude": 30.215,
+      "longitude": 120.11,
+      "grid": [
+        2,
+        2
+      ]
+    },
+    "end_point": {
+      "latitude": 30.285,
+      "longitude": 120.19,
+      "grid": [
+        18,
+        18
+      ]
+    },
+    "fixed_altitude_m": 80,
+    "supported_altitudes_m": [
+      60,
+      80,
+      100,
+      120
+    ],
+    "departure_time_note": "fixed departure-time weather snapshot; no per-segment arrival-time forecast"
+  },
+  "date_range": {
+    "start": "2025-01-01",
+    "end": "2025-12-31"
+  },
+  "forecast_source": {
+    "provider": "open_meteo_previous_runs",
+    "model": "best_match",
+    "lead_time_hours": 24,
+    "initialization_time": "unavailable_by_provider",
+    "visibility": "assumed_10000m_because_previous_runs_visibility_unavailable",
+    "source_height_m": [
+      10,
+      100,
+      200
+    ],
+    "raw_cache_dir": "data/raw/forecast/open_meteo_previous_runs"
+  },
+  "reference_source": {
+    "provider": "open_meteo_era5_seamless",
+    "model": "era5_seamless",
+    "visibility_provider": "iem_zshc_metar",
+    "visibility_station": "ZSHC",
+    "source_height_m": [
+      10,
+      100
+    ],
+    "raw_cache_dir": "data/raw/reference",
+    "label": "reanalysis plus point-observed visibility; not UAV observations"
+  },
+  "variables": [
+    "wind_speed",
+    "wind_direction",
+    "gust",
+    "rain",
+    "visibility",
+    "temperature",
+    "humidity"
+  ],
+  "altitudes": [
+    60,
+    80,
+    100,
+    120
+  ],
+  "lead_time_hours": 24,
+  "sample_count": 315360,
+  "usable_sample_count": 313632,
+  "missing_rate": {
+    "wind_speed": 0.0,
+    "gust": 0.0,
+    "rain": 0.0,
+    "visibility": 0.0,
+    "wind_speed_reference": 0.0,
+    "gust_reference": 0.0,
+    "rain_reference": 0.0,
+    "visibility_reference": 0.0029680365296803654
+  },
+  "forecast_initialization_time": "unavailable_by_provider",
+  "information_time_definition": "valid_time minus fixed 24-hour Previous Runs offset",
+  "split": {
+    "method": "chronological_unique_valid_time",
+    "train_fraction": 0.7,
+    "validation_fraction": 0.15,
+    "test_fraction": 0.15,
+    "embargo_hours": 24,
+    "shuffle": false
+  },
+  "split_ranges": {
+    "test": {
+      "start": "2025-11-07T06:00:00+00:00",
+      "end": "2025-12-31T23:00:00+00:00",
+      "rows": 47304,
+      "unique_times": 1314
+    },
+    "train": {
+      "start": "2025-01-01T00:00:00+00:00",
+      "end": "2025-09-12T11:00:00+00:00",
+      "rows": 219888,
+      "unique_times": 6108
+    },
+    "validation": {
+      "start": "2025-09-13T12:00:00+00:00",
+      "end": "2025-11-06T05:00:00+00:00",
+      "rows": 46440,
+      "unique_times": 1290
+    }
+  },
+  "config_sha256": "ac42de9f83638ed270a4f7150b5d442937c95b15287d5591b6d7b75ea8eaaedf",
+  "raw_file_count": 75,
+  "raw_files_sha256": {
+    "data/raw/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "data/raw/forecast/open_meteo_previous_runs/forecast_2025-01-01_2025-01-31_7901e609b86da5cdbb25.json": "d8b9f7625d875239211265a491d5946583f5d25102a8b9d6aacab7d485f1bf90",
+    "data/raw/forecast/open_meteo_previous_runs/forecast_2025-01-01_2025-01-31_7901e609b86da5cdbb25.request.json": "69d462b498678560fd0014a02595bc4f3fc09309f81bf50189ca16391526af5b",
+    "data/raw/forecast/open_meteo_previous_runs/forecast_2025-01-01_2025-01-31_cf32c0991ca785073d07.json": "d0252c242076c94c55e17fb709070ab307a994954c64f34021569166a2e12f0f",
+    "data/raw/forecast/open_meteo_previous_runs/forecast_2025-01-01_2025-01-31_cf32c0991ca785073d07.request.json": "f8c5ce1bc27f4106b784f40882138c11a5be7ebf8d663a8c3ace5e8e33d57867",
+    "data/raw/forecast/open_meteo_previous_runs/forecast_2025-02-01_2025-02-28_b78499ceee5aa5533f7c.json": "967af8bad27c8a9cf6087a78953c15dee4110e3e188c2571c86ff8fd6b28bbf0",
+    "data/raw/forecast/open_meteo_previous_runs/forecast_2025-02-01_2025-02-28_b78499ceee5aa5533f7c.request.json": "dd25f76728508a29a39cd0dd1d0ff1b2b05cff3b542a08c93507ea7c538663db",
+    "data/raw/forecast/open_meteo_previous_runs/forecast_2025-02-01_2025-02-28_d5398d7d5cd54b61319d.json": "54f9919dca0fbfe1a62a3c66b2afc08304fc0bdbcbe724a2c0a86e44f54837e7",
+    "data/raw/forecast/open_meteo_previous_runs/forecast_2025-02-01_2025-02-28_d5398d7d5cd54b61319d.request.json": "0c26b7df86f3e86a1e31c74060a4fa20d1d41cbb04f02a01842f453d6b0d47a4",
+    "data/raw/forecast/open_meteo_previous_runs/forecast_2025-03-01_2025-03-31_3f5cb1ccb945caf9ef94.json": "9fe62f0d8154cfaf5c0de9de539990c7d7d7969611427453adad2a369fed5585",
+    "data/raw/forecast/open_meteo_previous_runs/forecast_2025-03-01_2025-03-31_3f5cb1ccb945caf9ef94.request.json": "d17368c98e58899961f0644844762b7476463599075cb1b2a3550f08f974ac28",
+    "data/raw/forecast/open_meteo_previous_runs/forecast_2025-03-01_2025-03-31_ddfe2873c9551859616b.json": "49e564868ca2f3e6aee6798f0f4c17b157c26298c7068dabc5b96c721f7c7521",
+    "data/raw/forecast/open_meteo_previous_runs/forecast_2025-03-01_2025-03-31_ddfe2873c9551859616b.request.json": "cd5f2ace955d94c92b33316de46816ec6705d27714f258fd839f11fef8fd063a",
+    "data/raw/forecast/open_meteo_previous_runs/forecast_2025-04-01_2025-04-30_510e8803593083ea40ef.json": "dca022d18ebb6899ab3c8b67b6948004266b065d8137e14f65a21ec0204bf1d2",
+    "data/raw/forecast/open_meteo_previous_runs/forecast_2025-04-01_2025-04-30_510e8803593083ea40ef.request.json": "783b2102223ed0b8dbc745f9c81027c09d337217170dbf2633ae4ace26a87de4",
+    "data/raw/forecast/open_meteo_previous_runs/forecast_2025-04-01_2025-04-30_5a17e6130aad1faa7833.json": "553391a8914f3023f712ebfb261e4f813f4322d76cc677a2cc9e4cc01799d8f0",
+    "data/raw/forecast/open_meteo_previous_runs/forecast_2025-04-01_2025-04-30_5a17e6130aad1faa7833.request.json": "0d700a13b183d211a8c3c4402fbbe742494f848328eac2be791f61c07efa7e36",
+    "data/raw/forecast/open_meteo_previous_runs/forecast_2025-05-01_2025-05-31_4a6ee5f694855a456343.json": "9a836be717e8942558f964d90a5d7b94e0fe088286a54d6bbdaeb1bc6e6aaf27",
+    "data/raw/forecast/open_meteo_previous_runs/forecast_2025-05-01_2025-05-31_4a6ee5f694855a456343.request.json": "e1b68c2d13fd0476064b5f3b6faa2b651f0690615c32d78f1f166369c7870774",
+    "data/raw/forecast/open_meteo_previous_runs/forecast_2025-05-01_2025-05-31_7e719db7396fbd13a71d.json": "d8ca44bc327963be51a233bec7c2c61f3370c795f988550192a59a6aca6391b9",
+    "data/raw/forecast/open_meteo_previous_runs/forecast_2025-05-01_2025-05-31_7e719db7396fbd13a71d.request.json": "fc1c070a094c6620b5af8f75694f2ffe47e45795b5ea5a348ee56237bc352578",
+    "data/raw/forecast/open_meteo_previous_runs/forecast_2025-06-01_2025-06-30_67f150872ad1e816855c.json": "62b4d3446544a8592ff77f73186efb31b21e2f13dba7e2206598fdc887702331",
+    "data/raw/forecast/open_meteo_previous_runs/forecast_2025-06-01_2025-06-30_67f150872ad1e816855c.request.json": "e18ab7e7b0cfbdd555e00d686f5125c930901f5c5605f7bf6e0a841b134693a7",
+    "data/raw/forecast/open_meteo_previous_runs/forecast_2025-06-01_2025-06-30_cdd25cedae5fc21b9f19.json": "c14e4ed590e54d990e8916c49ae4a0c62f391f6d859dd54063ef5c81b2e16af4",
+    "data/raw/forecast/open_meteo_previous_runs/forecast_2025-06-01_2025-06-30_cdd25cedae5fc21b9f19.request.json": "edb8e0a7ff24fa1a0f6d2e063c52e49de8b821e21e0b01d2123e6599d8aba78b",
+    "data/raw/forecast/open_meteo_previous_runs/forecast_2025-07-01_2025-07-31_1c55c10328628106085b.json": "fd608619d97f860d1b610f7438643eb32b6ea68231bc413fcd01bda1a14db6b1",
+    "data/raw/forecast/open_meteo_previous_runs/forecast_2025-07-01_2025-07-31_1c55c10328628106085b.request.json": "1312770c4416ef2ead3f844e767fa9c61e91b4e925d43ffc336d1af6e82e6105",
+    "data/raw/forecast/open_meteo_previous_runs/forecast_2025-07-01_2025-07-31_9ea9a638ba1795405109.json": "32fdfd16c9d816a55425dbcbb823f072c1238c99dc44476782e3a38450418485",
+    "data/raw/forecast/open_meteo_previous_runs/forecast_2025-07-01_2025-07-31_9ea9a638ba1795405109.request.json": "7950ee483dcbf1736e2a6420222a1f681d339647cc8d7bdc99615d85b6b2f4bf",
+    "data/raw/forecast/open_meteo_previous_runs/forecast_2025-08-01_2025-08-31_3bbe465c26cb24b22aca.json": "58c35e4cd686a53eb180afa1e84f4a5d6398ab22ab09ecb9ee0ef4e10eeae958",
+    "data/raw/forecast/open_meteo_previous_runs/forecast_2025-08-01_2025-08-31_3bbe465c26cb24b22aca.request.json": "137cc067fd0e33e7b8ef074146487fb86fcaebd3fa74ab86919001cd2bab7dba",
+    "data/raw/forecast/open_meteo_previous_runs/forecast_2025-08-01_2025-08-31_99eca6485f13416ac0ec.json": "fb008bffd853ddfec03c499beacab654499a5121d238b8bccd730c83336b8cc2",
+    "data/raw/forecast/open_meteo_previous_runs/forecast_2025-08-01_2025-08-31_99eca6485f13416ac0ec.request.json": "4417023ee90a0263c74cab9e2e9511b73c5308d8b27958aa02037a392fc2f938",
+    "data/raw/forecast/open_meteo_previous_runs/forecast_2025-09-01_2025-09-30_2cd683e10a7c9a04329d.json": "10fabc84c39f77d4fbcb640165da000ab8f37b95cfd82c2957a726ff93e456bf",
+    "data/raw/forecast/open_meteo_previous_runs/forecast_2025-09-01_2025-09-30_2cd683e10a7c9a04329d.request.json": "33d0e8c3dd916ecfaf5f947eed16916e3c37937a92170e05056faf283834ff08",
+    "data/raw/forecast/open_meteo_previous_runs/forecast_2025-09-01_2025-09-30_e0880ed33cd270d751b4.json": "d66f9b4ce0b6a28d49044937d872a9d735292d629b86eda219f82599e10032e3",
+    "data/raw/forecast/open_meteo_previous_runs/forecast_2025-09-01_2025-09-30_e0880ed33cd270d751b4.request.json": "4fed5308d856db42c3c70030a58ddbb3c69275234e254a25ec9a866101d6d30e",
+    "data/raw/forecast/open_meteo_previous_runs/forecast_2025-10-01_2025-10-31_7773d41a75194eddd4d6.json": "28ef4c336b9383d4b9b3bc67529e7629b2ea706c3ae5b3dd40064ae10424f6e8",
+    "data/raw/forecast/open_meteo_previous_runs/forecast_2025-10-01_2025-10-31_7773d41a75194eddd4d6.request.json": "53669de1ed511145b32f70da63552225bf36d8c15f4e03e3e6dc42fecd68f7dc",
+    "data/raw/forecast/open_meteo_previous_runs/forecast_2025-10-01_2025-10-31_7b553d9f8240f39b845e.json": "461b39b878141d4f7c009a6a97cde202b3d6f64297310f72a2d17f2fc5ccb2ab",
+    "data/raw/forecast/open_meteo_previous_runs/forecast_2025-10-01_2025-10-31_7b553d9f8240f39b845e.request.json": "0cc0acc590562aa6437774c3aca3fd5cd7643260ec95d280a63d9aff66efccb9",
+    "data/raw/forecast/open_meteo_previous_runs/forecast_2025-11-01_2025-11-30_14cf4ea7ed62d364d3ac.json": "698ef39e50d8149c1209d9f1cb1bb63c377802406084566d1d88f2e24736fcff",
+    "data/raw/forecast/open_meteo_previous_runs/forecast_2025-11-01_2025-11-30_14cf4ea7ed62d364d3ac.request.json": "1182006098f8500419a7d3ccb9e174b3dac0c9d53906c7be40e7ff9032ebb4b2",
+    "data/raw/forecast/open_meteo_previous_runs/forecast_2025-11-01_2025-11-30_e723399872d378c0a346.json": "bd6e30775633e831540208ba33e0c16b89a608159864abb1b4ca96c01357ede6",
+    "data/raw/forecast/open_meteo_previous_runs/forecast_2025-11-01_2025-11-30_e723399872d378c0a346.request.json": "d90d824441ee89e820261cae5a8b59adf8a92f2229915e128dd7ff8ee87398d8",
+    "data/raw/forecast/open_meteo_previous_runs/forecast_2025-12-01_2025-12-31_20232c8dcd2e1d0fb77f.json": "a15617fffc044bb8e6835e6f23f08778eede31ff84e02e5b7bf6df1b6091fe29",
+    "data/raw/forecast/open_meteo_previous_runs/forecast_2025-12-01_2025-12-31_20232c8dcd2e1d0fb77f.request.json": "6cd905b31f54a70e466262e613733b143822e3c4ab446f28deda8a828507bdd3",
+    "data/raw/forecast/open_meteo_previous_runs/forecast_2025-12-01_2025-12-31_dc5f0c299ee7173d6b31.json": "f9d21db8b444218a9c175972efa409e45a00941d61e957f7886c1d0d38328eba",
+    "data/raw/forecast/open_meteo_previous_runs/forecast_2025-12-01_2025-12-31_dc5f0c299ee7173d6b31.request.json": "e49432dcd0d0dadf50fbd8ab8259b908dcadc2f2ab599213a9cab0a087b616b0",
+    "data/raw/reference/era5_2025-01-01_2025-01-31_6bab9e2277f36ee858a4.json": "6ffad5f285f5fe2892ebf5f1c637f4c916538772320b01c5a52f881e738ab058",
+    "data/raw/reference/era5_2025-01-01_2025-01-31_6bab9e2277f36ee858a4.request.json": "61a309d3cba672b5d2de4e39c9ca39034756955b37e49c60c2f00c7ca96d3b96",
+    "data/raw/reference/era5_2025-02-01_2025-02-28_618016fff220002a0394.json": "ace55e594164442c6cff19730a61a9f15c1537f0627b844e0d273b6dbe52b19d",
+    "data/raw/reference/era5_2025-02-01_2025-02-28_618016fff220002a0394.request.json": "da3389b1bb2e50560eaae1b74e3ba40005cb0ed66b4c49c2cd68dcafcac24141",
+    "data/raw/reference/era5_2025-03-01_2025-03-31_3a87e89a7e311a5d48a3.json": "cd26b405d6ab11890017e6b92fe384f1357fc7f7652e79fef4dc7b4f01b937d2",
+    "data/raw/reference/era5_2025-03-01_2025-03-31_3a87e89a7e311a5d48a3.request.json": "683f825447fc65bbab3432d58bbe481c0e3db49df361bd1f6d7abb725f190d11",
+    "data/raw/reference/era5_2025-04-01_2025-04-30_2b335cef22cbbf8dab6d.json": "0ad9e21eb4c66dd81e4944cb0ee8e4da67e4958af1e17f70c3592f617e71169a",
+    "data/raw/reference/era5_2025-04-01_2025-04-30_2b335cef22cbbf8dab6d.request.json": "ee58b390db462ffe17e9e2bd827d41a617b20613eff6bf50e2f0721da56e626f",
+    "data/raw/reference/era5_2025-05-01_2025-05-31_692b317324112939a8ef.json": "e9e48fe6037f7c69d6cfd923910b888bf34f2e6d2edba2c032efb752299bd90c",
+    "data/raw/reference/era5_2025-05-01_2025-05-31_692b317324112939a8ef.request.json": "1fa14a18f1f49701c2e239d6deb8857abc09ffd3f7ab6a6ea50b4df0a8ab4b35",
+    "data/raw/reference/era5_2025-06-01_2025-06-30_b8115cfa9c627b991b5d.json": "cc9a746b50c56f0040a843d73a9bd575b925f33dc1f875375e295cab191a2448",
+    "data/raw/reference/era5_2025-06-01_2025-06-30_b8115cfa9c627b991b5d.request.json": "370bfebd03628b075fb3c8f14e46d8b84edb495b98231d367fa4133ca1e29ddb",
+    "data/raw/reference/era5_2025-07-01_2025-07-31_143b6d0f0ffe0bf1375d.json": "e1c3d1a6f0df2c35783a3adb36e3fe242e1d5ac7d94d6d759eab4b89b14b9074",
+    "data/raw/reference/era5_2025-07-01_2025-07-31_143b6d0f0ffe0bf1375d.request.json": "13c0673d3d2869882c3a9fa2a2e6f020fd4cd2eb83188bd87554e7d56010f73b",
+    "data/raw/reference/era5_2025-08-01_2025-08-31_c22fdec478808d9b9ed9.json": "776136a7ef5818cba628a4d7971d15f949f211975bccf903a16b3081273fd752",
+    "data/raw/reference/era5_2025-08-01_2025-08-31_c22fdec478808d9b9ed9.request.json": "f3dc4f3e718d2be5ab812b55470814db49026bd6502921a69caab4868d976494",
+    "data/raw/reference/era5_2025-09-01_2025-09-30_2a1e21c2aa8336fd174c.json": "ad57adea35917c47ec01e50f45289a9d59ee604d50c05a3be255fb9fe342dcf5",
+    "data/raw/reference/era5_2025-09-01_2025-09-30_2a1e21c2aa8336fd174c.request.json": "ff5f8b9d90f14c590db3b5777277c0d08607d6f3c6af8dd8f89490627b025a50",
+    "data/raw/reference/era5_2025-10-01_2025-10-31_f86442e634068ade930e.json": "3af3d7b31dbd1b0149d7a4137bc2080e126b36fb64454035f03fe7c4f7e6c9d5",
+    "data/raw/reference/era5_2025-10-01_2025-10-31_f86442e634068ade930e.request.json": "8903b7d68eb43b40de66d16df40049317539d632641891c2e76ee302276b2d0f",
+    "data/raw/reference/era5_2025-11-01_2025-11-30_0342823af3c1a6b25c78.json": "2f7a2adc7ae3787ec9a2228a6260534d9df333ecdfc12c7643f1934685f8d877",
+    "data/raw/reference/era5_2025-11-01_2025-11-30_0342823af3c1a6b25c78.request.json": "f28264b13935f07f69ad6f301fbf1181a61ebaac060112b5e6f2ef9698e0ec8e",
+    "data/raw/reference/era5_2025-12-01_2025-12-31_745badd8ad34fe1b11d6.json": "391eef41bbfefb27b31094b7b7345c44c0973de81f062bfc065452e324b60dd9",
+    "data/raw/reference/era5_2025-12-01_2025-12-31_745badd8ad34fe1b11d6.request.json": "3fb75b4bea9ef8f9c2f6891f0118d449907d2585b7d62f052f7a410b2f0613f9",
+    "data/raw/reference/iem_metar/ZSHC_2025-01-01_2025-12-31_f4aa4c0301d8cca16a73.csv": "bc31bad93ca67d19ce53bcd890956e772604fdbeaface1f6b0d6fe2de437e24c",
+    "data/raw/reference/iem_metar/ZSHC_2025-01-01_2025-12-31_f4aa4c0301d8cca16a73.request.json": "b3a1da7df7704efa21e680f8ab15d249e9fdb2c85ceec079eeda64427c6245e1"
+  },
+  "notes": [
+    "ERA5-Seamless is reanalysis/reference data, not UAV observation.",
+    "ERA5 120 m wind is explicitly extrapolated from 10/100 m vectors.",
+    "ZSHC METAR visibility is exact-hour point observation broadcast over the validation box.",
+    "Open-Meteo Previous Runs exposes fixed lead offset but not exact forecast initialization time.",
+    "Forecast visibility is an explicit 10000 m assumption; METAR visibility is never used on the forecast side."
+  ]
+}

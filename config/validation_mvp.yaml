@@ -1,0 +1,89 @@
+dataset_version: real_hangzhou_mvp_v1
+region:
+  name: Hangzhou public validation box
+  geographic_bbox:
+    south: 30.205
+    west: 120.098
+    north: 30.295
+    east: 120.202
+  center: {latitude: 30.25, longitude: 120.15}
+  weather_sampling_shape: [3, 3]
+  route_grid:
+    rows: 21
+    cols: 21
+    cell_size_m: 500
+
+mission:
+  route_id: Route-A
+  label: simulated mission endpoints
+  start_point: {latitude: 30.215, longitude: 120.110, grid: [2, 2]}
+  end_point: {latitude: 30.285, longitude: 120.190, grid: [18, 18]}
+  fixed_altitude_m: 80
+  supported_altitudes_m: [60, 80, 100, 120]
+  departure_time_note: fixed departure-time weather snapshot; no per-segment arrival-time forecast
+
+period:
+  start_date: '2025-01-01'
+  end_date: '2025-12-31'
+  backtest_days: 30
+  timezone: UTC
+
+forecast:
+  provider: open_meteo_previous_runs
+  model: best_match
+  lead_time_hours: 24
+  initialization_time: unavailable_by_provider
+  visibility: assumed_10000m_because_previous_runs_visibility_unavailable
+  source_height_m: [10, 100, 200]
+  raw_cache_dir: data/raw/forecast/open_meteo_previous_runs
+
+reference:
+  provider: open_meteo_era5_seamless
+  model: era5_seamless
+  visibility_provider: iem_zshc_metar
+  visibility_station: ZSHC
+  source_height_m: [10, 100]
+  raw_cache_dir: data/raw/reference
+  label: reanalysis plus point-observed visibility; not UAV observations
+
+variables:
+  - wind_speed
+  - wind_direction
+  - gust
+  - rain
+  - visibility
+  - temperature
+  - humidity
+
+height_semantics:
+  wind_80m: vector interpolation of native 10m and 100m wind
+  wind_120m: vector extrapolation of native 10m and 100m wind for ERA5 reference only
+  wind_60m: vector interpolation of 10m and derived 80m wind
+  wind_100m: vector interpolation of derived 80m and derived 120m wind
+  gust: native/modelled 10m gust retained at every supported flight height
+  forecast_visibility: assumed 10000m; historical forecast visibility unavailable from provider
+
+split:
+  method: chronological_unique_valid_time
+  train_fraction: 0.70
+  validation_fraction: 0.15
+  test_fraction: 0.15
+  embargo_hours: 24
+  shuffle: false
+
+uav:
+  profile: demo_quad
+  parameters_status: assumed UAV parameters
+
+risk:
+  threshold: 0.65
+  critical: 0.85
+  weights: {wind: 0.20, crosswind: 0.20, gust: 0.25, rain: 0.20, visibility: 0.15}
+  probability_label: model-internal risk-score exceedance frequency
+
+planner:
+  risk_weight: 6.0
+  uncertainty_weight: 4.0
+  energy_weight: 0.3
+  time_weight: 0.2
+  seed: 2026

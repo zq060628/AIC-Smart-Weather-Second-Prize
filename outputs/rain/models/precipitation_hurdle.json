@@ -1,0 +1,21 @@
+{
+  "model": {
+    "version": "hurdle_v3",
+    "fit_partition": "train",
+    "train_end": "2025-09-12 11:00:00+00:00",
+    "calibration_end": "2025-10-09 23:00:00+00:00",
+    "calibration_partition": "early_validation",
+    "assessment_start": "2025-10-11 00:00:00+00:00",
+    "event": "reference rain > 0",
+    "threshold": 0.0
+  },
+  "train_rows": 54972,
+  "calibration_rows": 5724,
+  "internal_assessment_rows": 5670,
+  "internal_brier_raw": 0.12116402116402117,
+  "internal_brier_classifier": 0.09174174178847569,
+  "internal_brier_calibrated": 0.09283828422428309,
+  "external_rows_used": 0,
+  "data_sha256": "2d2a5207e3dfdafa75750d5cf05fb2f79592dfc0e6eb995dfaf4df743c5d69de",
+  "artifact_sha256": "051ce98981828456af78d67cd8f1db10ab2a9efa6bbac8961e9ed934a5eea63d"
+}

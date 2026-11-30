@@ -1,0 +1,66 @@
+{
+  "created_at": "2026-10-07T02:27:33.690065+00:00",
+  "dataset": "data\\processed\\paired\\real_weather_pairs.parquet",
+  "dataset_sha256": "2d2a5207e3dfdafa75750d5cf05fb2f79592dfc0e6eb995dfaf4df743c5d69de",
+  "models": [
+    "raw",
+    "random_forest",
+    "xgboost",
+    "lightgbm",
+    "temporal_lightgbm"
+  ],
+  "selected_model": "raw",
+  "selection_rule": "lowest mean validation MAE divided by Raw validation MAE across wind/gust/rain",
+  "train_rows": 219888,
+  "validation_rows": 46440,
+  "test_rows": 47304,
+  "ranges": {
+    "train": {
+      "start": "2025-01-01T00:00:00+00:00",
+      "end": "2025-09-12T11:00:00+00:00"
+    },
+    "validation": {
+      "start": "2025-09-13T12:00:00+00:00",
+      "end": "2025-11-06T05:00:00+00:00"
+    },
+    "test": {
+      "start": "2025-11-07T06:00:00+00:00",
+      "end": "2025-12-31T23:00:00+00:00"
+    }
+  },
+  "information_time_checks": {
+    "max_train_valid_before_min_validation_information": true,
+    "max_validation_valid_before_min_test_information": true
+  },
+  "uncertainty": {
+    "source": "real-validation-residuals",
+    "correction": "raw",
+    "fit_partition": "validation",
+    "calibration_start": "2025-09-13 12:00:00+00:00",
+    "calibration_end": "2025-11-06 05:00:00+00:00",
+    "rows": 46368,
+    "forecast_sources": [
+      "open-meteo-previous-runs-best-match"
+    ],
+    "reference_sources": [
+      "open-meteo-era5-seamless+iem-zshc-metar-visibility"
+    ],
+    "version": "real_empirical_joint_bootstrap_by_altitude_v1",
+    "selection_partition": "validation",
+    "selected_model": "raw",
+    "test_labels_used": false,
+    "method": "empirical joint-row bootstrap; no Gaussian assumption",
+    "altitude_banks": {
+      "60": "real_residual_distribution_h60.json",
+      "80": "real_residual_distribution_h80.json",
+      "100": "real_residual_distribution_h100.json",
+      "120": "real_residual_distribution_h120.json"
+    },
+    "diagnostic_reason": "Validation wind residual std varies by altitude; rain residuals are heavy-tailed."
+  },
+  "test_role": "locked final evaluation only",
+  "labels": {
+    "forecast": "real fixed-lead historical forecast",
+    "reference": "ERA5-Seamless reanalysis plus point METAR visibility"
+  }
+}

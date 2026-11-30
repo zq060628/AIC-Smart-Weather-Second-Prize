@@ -1,0 +1,3 @@
+AeroWeather UAV model
+Copyright (c) 2026 AeroWeather project contributors.
+Original project asset. Licensed under CC0 1.0 Universal for project demonstration and redistribution.

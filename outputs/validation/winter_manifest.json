@@ -1,0 +1,20 @@
+{
+  "period": "winter",
+  "rows": 27648,
+  "start": "2025-12-31 00:00:00+00:00",
+  "end": "2026-01-31 23:00:00+00:00",
+  "sha256": "9d860d88d6afcf0352816db5116ae02d5852673b68a0b16282041679c2754f52",
+  "reference": "ERA5 regional wind/rain plus ZSHC point-observed visibility",
+  "raw": {
+    "data\\raw\\external_v2\\winter\\forecast\\forecast_2025-12-31_2025-12-31_fc516b9cd598a7d4d613.json": "2a7160d91433d230c16a3991bed635044c5e7cdec5dda8a4232fba82c79babac",
+    "data\\raw\\external_v2\\winter\\forecast\\forecast_2025-12-31_2025-12-31_fc516b9cd598a7d4d613.request.json": "d4179001a61994a6fb9949204c48cb0fcdb0b39aa4269a84e74d8ff357ab25df",
+    "data\\raw\\external_v2\\winter\\forecast\\forecast_2026-01-01_2026-01-31_c67039f84934274088bd.json": "1205c262b0c44eeae5f7a15742fbc9e501858943df8a5083ed416cddae1492e5",
+    "data\\raw\\external_v2\\winter\\forecast\\forecast_2026-01-01_2026-01-31_c67039f84934274088bd.request.json": "3290c3dbb3f558f8cc4884f5b7a32a9181d4ba91a13a8df3bb536258e7398543",
+    "data\\raw\\external_v2\\winter\\reference\\era5_2025-12-31_2025-12-31_e9914b7f5c782fd3c543.json": "0bab1c455993713c4e7562457d70021511d701cd201cf81eb77fcc3a7b5838aa",
+    "data\\raw\\external_v2\\winter\\reference\\era5_2025-12-31_2025-12-31_e9914b7f5c782fd3c543.request.json": "6b9dd37488f8c5288dbd40f6894408ae493740e147d2d1a288210279ca1369ef",
+    "data\\raw\\external_v2\\winter\\reference\\era5_2026-01-01_2026-01-31_921ff8358850610939c8.json": "a24a2e701c193208c7c9883bf38244ed5c8001c5c6792e8556f6a510eda01e2b",
+    "data\\raw\\external_v2\\winter\\reference\\era5_2026-01-01_2026-01-31_921ff8358850610939c8.request.json": "a85e303558b456fafb036857dea74bed53d57eb7ebe88e259e10176bf985b067",
+    "data\\raw\\external_v2\\winter\\reference\\iem_metar\\ZSHC_2025-12-31_2026-02-01_4b3c52dcf8b74752bd6a.csv": "9557e99a228a3c8b6e64fb447f8bf7541357c2fcca45ad10e001b77944d71b05",
+    "data\\raw\\external_v2\\winter\\reference\\iem_metar\\ZSHC_2025-12-31_2026-02-01_4b3c52dcf8b74752bd6a.request.json": "28f5419f47ce3f929b1b9a4f9bc5a014356187747444a3759568727cd90be3a2"
+  }
+}

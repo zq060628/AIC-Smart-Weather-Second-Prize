@@ -1,0 +1,74 @@
+{
+  "frozen_at": "2026-10-27T02:09:40.041715+00:00",
+  "policies": [
+    "raw_hard",
+    "hybrid_hard",
+    "fixed_margin",
+    "legacy_budget",
+    "trajectory_no_observation",
+    "full",
+    "full_no_ai",
+    "full_static",
+    "full_unconditional"
+  ],
+  "months": [
+    "2026-01",
+    "2026-07"
+  ],
+  "hours_utc": [
+    0,
+    6
+  ],
+  "routes": [
+    [
+      [
+        2,
+        2
+      ],
+      [
+        18,
+        18
+      ]
+    ],
+    [
+      [
+        2,
+        18
+      ],
+      [
+        18,
+        2
+      ]
+    ]
+  ],
+  "profile": "demo_quad",
+  "height_m": 80,
+  "budget": 0.1,
+  "samples": 256,
+  "max_expansions": 1500,
+  "spatial": true,
+  "metrics": [
+    "completion",
+    "reference_exceeded_among_completed",
+    "reference_clear_completed_per_task",
+    "duration",
+    "energy",
+    "p95_seconds"
+  ],
+  "bootstrap": {
+    "unit": "UTC day",
+    "repetitions": 2000,
+    "seed": 2026
+  },
+  "observation_latency_minutes": 10,
+  "models_fitted_on": "2025 validation only",
+  "python": "3.11.5",
+  "hashes": {
+    "src/planner/risk_budget.py": "f66d8cc766d56d244bd4b59a330f1116100bc8a786be663e8a6f4460079bf36c",
+    "src/models/trajectory_scenarios.py": "7ae30a0d78378388bfd8fa4a265acacc045f81aff3ddd8d03baf92ac7c57e0dd",
+    "src/models/scenario_calibration.py": "52dfbb354e5a7c282964587ef2359708cf78fd6a6cc0aed11bc8fd077f48db18",
+    "scripts/evaluate_external_v2.py": "480758f750645edc07a14b115e24fac31a814bc9f4192e32c77ad881d2b16101",
+    "outputs/validation/models/trajectory_scenarios.joblib": "2929aedaf97332c1544a9929c69da16c190dfa86f4685b142aeffaf60df8dc81",
+    "config/uav_profiles.yaml": "b601a42688ca4c42b36f6868acd01d6ac08aca03b1184e33145223807210af0d"
+  }
+}

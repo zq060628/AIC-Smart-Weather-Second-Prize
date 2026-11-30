@@ -1,0 +1,93 @@
+{
+  "total_rows": 315360,
+  "usable_model_rows": 315360,
+  "usable_full_risk_rows": 314424,
+  "invalid_sample_count": 0,
+  "missing_rate": {
+    "wind_speed": 0.0,
+    "gust": 0.0,
+    "rain": 0.0,
+    "visibility": 0.0,
+    "wind_speed_reference": 0.0,
+    "gust_reference": 0.0,
+    "rain_reference": 0.0,
+    "visibility_reference": 0.0029680365296803654
+  },
+  "variable_ranges": {
+    "wind_speed": {
+      "min": 0.0,
+      "max": 16.785999999999998
+    },
+    "gust": {
+      "min": 0.2,
+      "max": 17.5
+    },
+    "rain": {
+      "min": 0.0,
+      "max": 28.5
+    },
+    "visibility": {
+      "min": 10000.0,
+      "max": 10000.0
+    },
+    "temperature": {
+      "min": -6.7,
+      "max": 39.8
+    },
+    "humidity": {
+      "min": 13.0,
+      "max": 100.0
+    }
+  },
+  "timestamp_range": {
+    "start": "2025-01-01T00:00:00+00:00",
+    "end": "2025-12-31T23:00:00+00:00"
+  },
+  "train_validation_test_range": {
+    "test": {
+      "start": "2025-11-07T06:00:00+00:00",
+      "end": "2025-12-31T23:00:00+00:00",
+      "rows": 47304,
+      "unique_times": 1314
+    },
+    "train": {
+      "start": "2025-01-01T00:00:00+00:00",
+      "end": "2025-09-12T11:00:00+00:00",
+      "rows": 219888,
+      "unique_times": 6108
+    },
+    "validation": {
+      "start": "2025-09-13T12:00:00+00:00",
+      "end": "2025-11-06T05:00:00+00:00",
+      "rows": 46440,
+      "unique_times": 1290
+    }
+  },
+  "altitude_source": {
+    "wind_80m": "vector interpolation of native 10m and 100m wind",
+    "wind_120m": "vector extrapolation of native 10m and 100m wind for ERA5 reference only",
+    "wind_60m": "vector interpolation of 10m and derived 80m wind",
+    "wind_100m": "vector interpolation of derived 80m and derived 120m wind",
+    "gust": "native/modelled 10m gust retained at every supported flight height",
+    "forecast_visibility": "assumed 10000m; historical forecast visibility unavailable from provider"
+  },
+  "interpolation_percentage": 1.0,
+  "reference_120m_extrapolation_percentage": 0.25,
+  "duplicated_timestamps": 0,
+  "lead_time_distribution": {
+    "24": 315360
+  },
+  "source_grid_separation_km": {
+    "mean": 5.115292776160957,
+    "max": 9.136358034233425
+  },
+  "timezone": "UTC",
+  "location_alignment": "exact request point and valid time; no nearest-time merge",
+  "notes": [
+    "ERA5-Seamless is reanalysis/reference data, not UAV observation.",
+    "ERA5 120 m wind is explicitly extrapolated from 10/100 m vectors.",
+    "ZSHC METAR visibility is exact-hour point observation broadcast over the validation box.",
+    "Open-Meteo Previous Runs exposes fixed lead offset but not exact forecast initialization time.",
+    "Forecast visibility is an explicit 10000 m assumption; METAR visibility is never used on the forecast side."
+  ]
+}

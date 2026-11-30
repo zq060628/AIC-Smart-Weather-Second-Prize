@@ -1,0 +1,16 @@
+{
+  "requested_at": "2026-10-27T02:03:19.288294+00:00",
+  "url": "https://previous-runs-api.open-meteo.com/v1/forecast",
+  "params": {
+    "latitude": "30.205,30.205,30.205,30.25,30.25,30.25,30.295,30.295,30.295",
+    "longitude": "120.098,120.15,120.202,120.098,120.15,120.202,120.098,120.15,120.202",
+    "start_date": "2025-12-31",
+    "end_date": "2025-12-31",
+    "timezone": "GMT",
+    "wind_speed_unit": "ms",
+    "models": "best_match",
+    "hourly": "temperature_2m_previous_day1,relative_humidity_2m_previous_day1,wind_speed_10m_previous_day1,wind_direction_10m_previous_day1,wind_speed_100m_previous_day1,wind_direction_100m_previous_day1,wind_speed_200m_previous_day1,wind_direction_200m_previous_day1,wind_gusts_10m_previous_day1,precipitation_previous_day1,visibility_previous_day1"
+  },
+  "response_url": "https://previous-runs-api.open-meteo.com/v1/forecast?latitude=30.205%2C30.205%2C30.205%2C30.25%2C30.25%2C30.25%2C30.295%2C30.295%2C30.295&longitude=120.098%2C120.15%2C120.202%2C120.098%2C120.15%2C120.202%2C120.098%2C120.15%2C120.202&start_date=2025-12-31&end_date=2025-12-31&timezone=GMT&wind_speed_unit=ms&models=best_match&hourly=temperature_2m_previous_day1%2Crelative_humidity_2m_previous_day1%2Cwind_speed_10m_previous_day1%2Cwind_direction_10m_previous_day1%2Cwind_speed_100m_previous_day1%2Cwind_direction_100m_previous_day1%2Cwind_speed_200m_previous_day1%2Cwind_direction_200m_previous_day1%2Cwind_gusts_10m_previous_day1%2Cprecipitation_previous_day1%2Cvisibility_previous_day1",
+  "sha256": "2a7160d91433d230c16a3991bed635044c5e7cdec5dda8a4232fba82c79babac"
+}

@@ -1,0 +1,5 @@
+{
+  "requested_at": "2026-10-27T03:04:57.161039+00:00",
+  "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/asos.py?station=ZSHC&data=all&year1=2026&month1=3&day1=31&year2=2026&month2=5&day2=1&tz=Etc%2FUTC&format=onlycomma&latlon=yes&elev=yes&missing=null&trace=0.0001&direct=no&report_type=1%2C2",
+  "sha256": "7e35f8d15245908e359a4bb479468d9abb3551e348ea97a755bc43dac49d35b4"
+}

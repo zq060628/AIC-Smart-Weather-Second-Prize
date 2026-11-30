@@ -1,0 +1,37 @@
+# 演示参数，未对应具体机型或经飞行试验标定。
+demo_quad:
+  name: 演示四旋翼
+  cruise_speed_mps: 12.0
+  power_w: 220.0
+  wind_safe_mps: 8.0
+  crosswind_safe_mps: 6.0
+  gust_safe_mps: 12.0
+  rain_safe_mm_h: 2.0
+  visibility_safe_m: 3000.0
+demo_inspection:
+  name: 演示巡检机
+  cruise_speed_mps: 15.0
+  power_w: 350.0
+  wind_safe_mps: 10.0
+  crosswind_safe_mps: 7.0
+  gust_safe_mps: 14.0
+  rain_safe_mm_h: 2.5
+  visibility_safe_m: 3000.0
+mavic3e_inspection:
+  name: DJI Mavic 3E 巡检转场
+  cruise_speed_mps: 10.0
+  power_w: 102.6666666667
+  wind_safe_mps: 12.0
+  crosswind_safe_mps: 8.0
+  gust_safe_mps: 12.0
+  rain_safe_mm_h: 0.0
+  visibility_safe_m: 3000.0
+  usable_energy_wh: 53.9
+  mission_duration_limit_s: 1890
+  battery_wh: 77.0
+  reserve_fraction: 0.30
+  published_max_duration_minutes: 45
+  manufacturer_source: https://enterprise.dji.com/mavic-3-enterprise/specs
+  published_parameters: [wind_safe_mps, battery_wh, published_max_duration_minutes]
+  mission_assumptions: [cruise_speed_mps, crosswind_safe_mps, gust_safe_mps, rain_safe_mm_h, visibility_safe_m, reserve_fraction]
+  power_model: battery_wh divided by published maximum flight time; nominal proxy

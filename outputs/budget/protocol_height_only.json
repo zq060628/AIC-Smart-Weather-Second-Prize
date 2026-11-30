@@ -1,0 +1,31 @@
+{
+  "scope": "development replay; previously inspected historical dates",
+  "hours": [
+    0,
+    6,
+    12,
+    18,
+    24,
+    30,
+    36,
+    42,
+    86,
+    240,
+    420
+  ],
+  "policies": [
+    "weighted",
+    "budget_05",
+    "budget_10",
+    "budget_20",
+    "budget_10_static"
+  ],
+  "altitude_m": 80,
+  "spatial_weather": true,
+  "profile": "demo_quad",
+  "reference": "ERA5/METAR regional reference, no shared terrain correction",
+  "source_hashes": {
+    "src/planner/risk_budget.py": "c66f209a98626f8427c3a6457ca927bebb3c34883a60b30941c370c07b9088e4",
+    "api/adapters/budget_service.py": "012d649f6177f6c47e01cd74b2471543d7a88a525ed70e08acd8047a777c14ce"
+  }
+}

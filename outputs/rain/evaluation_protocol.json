@@ -1,0 +1,44 @@
+{
+  "frozen_at": "2026-10-27T03:15:07.566619+00:00",
+  "budget": 0.1,
+  "rain_safe_mm_h": 0,
+  "aircraft": "mavic3e_inspection",
+  "start": [
+    6,
+    6
+  ],
+  "goal": [
+    14,
+    14
+  ],
+  "hours_utc": [
+    0,
+    6
+  ],
+  "policies": [
+    "additive_v2",
+    "interval_only",
+    "hard_only",
+    "hurdle_uncalibrated",
+    "hurdle_calibrated"
+  ],
+  "development_months": [
+    "2026-01",
+    "2026-07"
+  ],
+  "new_holdout_month": "2026-04",
+  "calibration_source": "2025 train + early validation",
+  "max_duration_s": 1890,
+  "max_energy_wh": 53.9,
+  "samples": 256,
+  "max_expansions": 1500,
+  "reference_rain_support": "forward exposed hour accumulation; all positive reference precipitation counts",
+  "hashes": {
+    "src/models/precipitation.py": "9862128c5d72aa8896106664f4eac8ea8bfb4ae76159a3a39a423ab598704d88",
+    "src/planner/risk_budget.py": "2a3d04ec026ba36f2dcc7cefae813a543539cc8fafce6747866d9a64d76caef2",
+    "scripts/evaluate_rain_v3.py": "b69a229fe3723607fc3aa063747525b513c654318c707dc48755a9571c5bea6e",
+    "scripts/train_precipitation_v3.py": "0cdfdcd0991fb5f08a764324888f5f36d41d6ba6133b85acc9448070444496c5",
+    "outputs/rain/models/precipitation_hurdle.joblib": "051ce98981828456af78d67cd8f1db10ab2a9efa6bbac8961e9ed934a5eea63d",
+    "config/uav_profiles.yaml": "b601a42688ca4c42b36f6868acd01d6ac08aca03b1184e33145223807210af0d"
+  }
+}

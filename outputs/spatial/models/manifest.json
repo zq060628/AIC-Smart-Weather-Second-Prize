@@ -1,0 +1,22 @@
+{
+  "version": "validation_gated_hybrid_v1",
+  "models_by_target": {
+    "wind_speed": "raw",
+    "gust": "temporal_lightgbm",
+    "rain": "raw"
+  },
+  "selection_partition": "validation",
+  "test_labels_used": false,
+  "residual_banks": {
+    "60": "hybrid_residual_h60.json",
+    "80": "hybrid_residual_h80.json",
+    "100": "hybrid_residual_h100.json",
+    "120": "hybrid_residual_h120.json"
+  },
+  "dataset": "data\\processed\\paired\\real_weather_pairs.parquet",
+  "model_sha256": "68131bd6a5315434e4b941921fc4511d585cac26259a27c9d446e40c77d67fc0",
+  "uncertainty_calibration": "uncertainty_calibration.csv",
+  "uncertainty_calibration_partition": "validation",
+  "uncertainty_evaluation_partition": "test",
+  "note": "AI correction is used only for variables where it wins on Validation."
+}

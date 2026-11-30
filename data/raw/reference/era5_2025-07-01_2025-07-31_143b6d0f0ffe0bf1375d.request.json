@@ -1,0 +1,16 @@
+{
+  "requested_at": "2026-10-07T02:20:01.797855+00:00",
+  "url": "https://archive-api.open-meteo.com/v1/archive",
+  "params": {
+    "latitude": "30.205,30.205,30.205,30.25,30.25,30.25,30.295,30.295,30.295",
+    "longitude": "120.098,120.15,120.202,120.098,120.15,120.202,120.098,120.15,120.202",
+    "start_date": "2025-07-01",
+    "end_date": "2025-07-31",
+    "timezone": "GMT",
+    "wind_speed_unit": "ms",
+    "models": "era5_seamless",
+    "hourly": "temperature_2m,relative_humidity_2m,wind_speed_10m,wind_direction_10m,wind_speed_100m,wind_direction_100m,wind_gusts_10m,precipitation"
+  },
+  "response_url": "https://archive-api.open-meteo.com/v1/archive?latitude=30.205%2C30.205%2C30.205%2C30.25%2C30.25%2C30.25%2C30.295%2C30.295%2C30.295&longitude=120.098%2C120.15%2C120.202%2C120.098%2C120.15%2C120.202%2C120.098%2C120.15%2C120.202&start_date=2025-07-01&end_date=2025-07-31&timezone=GMT&wind_speed_unit=ms&models=era5_seamless&hourly=temperature_2m%2Crelative_humidity_2m%2Cwind_speed_10m%2Cwind_direction_10m%2Cwind_speed_100m%2Cwind_direction_100m%2Cwind_gusts_10m%2Cprecipitation",
+  "sha256": "e1c3d1a6f0df2c35783a3adb36e3fe242e1d5ac7d94d6d759eab4b89b14b9074"
+}

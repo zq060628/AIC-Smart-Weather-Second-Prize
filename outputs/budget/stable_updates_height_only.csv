@@ -1,0 +1,13 @@
+﻿strength,policy,action,changed,feasible,scenario_exceedance
+0.0,always,recompute,False,True,0.0078125
+0.0,stable,keep,False,True,0.0078125
+0.03,always,recompute,False,True,0.0078125
+0.03,stable,keep,False,True,0.0078125
+0.08,always,recompute,False,True,0.0078125
+0.08,stable,keep,False,True,0.0078125
+0.25,always,recompute,False,True,0.0078125
+0.25,stable,keep,False,True,0.0078125
+0.08,always,recompute,False,True,0.0078125
+0.08,stable,keep,False,True,0.0078125
+0.0,always,recompute,False,True,0.0078125
+0.0,stable,keep,False,True,0.0078125

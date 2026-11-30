@@ -1,0 +1,19 @@
+# Python environments and runtime files
+.venv*/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.cache/
+.run/
+/data/cache/
+
+# Local credentials
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Frontend dependencies and build output
+node_modules/
+/web3d/dist/
+*.tsbuildinfo

@@ -1,0 +1,49 @@
+{
+  "development": {
+    "tasks": 124,
+    "completed": 48,
+    "reference_exceeded": 2,
+    "reference_rain_exceeded": 2,
+    "completion_day_bootstrap_95": [
+      0.2903225806451613,
+      0.4838709677419355
+    ],
+    "clear_completion_day_bootstrap_95": [
+      0.27419354838709675,
+      0.46774193548387094
+    ],
+    "failure_cases": [
+      {
+        "time": "2026-01-04 00:00:00+00:00",
+        "reference_factors": "['rain']",
+        "scenario_exceedance": 0.0703125
+      },
+      {
+        "time": "2026-01-31 06:00:00+00:00",
+        "reference_factors": "['rain']",
+        "scenario_exceedance": 0.0625
+      }
+    ]
+  },
+  "holdout": {
+    "tasks": 60,
+    "completed": 18,
+    "reference_exceeded": 0,
+    "reference_rain_exceeded": 0,
+    "completion_day_bootstrap_95": [
+      0.18333333333333332,
+      0.43333333333333335
+    ],
+    "clear_completion_day_bootstrap_95": [
+      0.18333333333333332,
+      0.43333333333333335
+    ],
+    "failure_cases": []
+  },
+  "holdout_probability": {
+    "rows": 6480,
+    "raw_binary_brier": 0.15046296296296297,
+    "uncalibrated_brier": 0.1207882847441077,
+    "calibrated_brier": 0.12849614160531564
+  }
+}

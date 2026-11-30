@@ -1,0 +1,116 @@
+{
+  "version": "joint_v1",
+  "scope": "post-review comparison; same 30 dates; simulated task endpoints",
+  "decision_time": "earliest candidate departure; all candidate information_time <= cutoff",
+  "delay_penalty": 0.02,
+  "uncertainty_weight": 1.0,
+  "parameter_search": false,
+  "summary": [
+    {
+      "policy": "joint",
+      "n": 30,
+      "planned": 29,
+      "evaluated": 29,
+      "reference_violation_count": 0,
+      "mean_reference_risk": 0.04576994398236319,
+      "mean_delay_hours": 0.5862068965517241,
+      "altitude_counts": {
+        "60": 29
+      }
+    },
+    {
+      "policy": "optimized_fixed60",
+      "n": 30,
+      "planned": 28,
+      "evaluated": 28,
+      "reference_violation_count": 0,
+      "mean_reference_risk": 0.06151681459088596,
+      "mean_delay_hours": 0.0,
+      "altitude_counts": {
+        "60": 28
+      }
+    },
+    {
+      "policy": "optimized_fixed80",
+      "n": 30,
+      "planned": 28,
+      "evaluated": 28,
+      "reference_violation_count": 0,
+      "mean_reference_risk": 0.06680325436737923,
+      "mean_delay_hours": 0.0,
+      "altitude_counts": {
+        "80": 28
+      }
+    },
+    {
+      "policy": "raw_fixed60",
+      "n": 30,
+      "planned": 30,
+      "evaluated": 30,
+      "reference_violation_count": 2,
+      "mean_reference_risk": 0.0756869870707188,
+      "mean_delay_hours": 0.0,
+      "altitude_counts": {
+        "60": 30
+      }
+    },
+    {
+      "policy": "raw_fixed80",
+      "n": 30,
+      "planned": 30,
+      "evaluated": 30,
+      "reference_violation_count": 2,
+      "mean_reference_risk": 0.08310849769774688,
+      "mean_delay_hours": 0.0,
+      "altitude_counts": {
+        "80": 30
+      }
+    }
+  ],
+  "paired_risk_reduction": {
+    "mean": 17.038774229286116,
+    "ci_low": 8.307346103131726,
+    "ci_high": 26.8322230184511,
+    "block_n": 29,
+    "replicates": 2000
+  },
+  "comparisons": [
+    {
+      "baseline": "raw_fixed80",
+      "paired_n": 29,
+      "mean_reduction_pct": 17.038774229286116,
+      "ci95_7day": [
+        10.05422754317658,
+        23.56638182461927
+      ]
+    },
+    {
+      "baseline": "raw_fixed60",
+      "paired_n": 29,
+      "mean_reduction_pct": 12.189301980652887,
+      "ci95_7day": [
+        5.211214385054732,
+        19.763967083131135
+      ]
+    },
+    {
+      "baseline": "optimized_fixed80",
+      "paired_n": 28,
+      "mean_reduction_pct": 14.53459005101958,
+      "ci95_7day": [
+        9.234350508711154,
+        19.301304471663695
+      ]
+    },
+    {
+      "baseline": "optimized_fixed60",
+      "paired_n": 28,
+      "mean_reduction_pct": 9.590691562250983,
+      "ci95_7day": [
+        4.474186208279023,
+        13.445576674793342
+      ]
+    }
+  ],
+  "elapsed_seconds": 73.14108589998796
+}

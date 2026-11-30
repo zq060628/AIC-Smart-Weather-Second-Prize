@@ -1,0 +1,135 @@
+{
+  "version": "review_v1",
+  "evaluation_status": "post-review reproduction; previously inspected Test",
+  "python": "3.11.5",
+  "dataset_sha256": "2d2a5207e3dfdafa75750d5cf05fb2f79592dfc0e6eb995dfaf4df743c5d69de",
+  "hybrid_sha256": "68131bd6a5315434e4b941921fc4511d585cac26259a27c9d446e40c77d67fc0",
+  "models_by_target": {
+    "wind_speed": "raw",
+    "gust": "temporal_lightgbm",
+    "rain": "raw"
+  },
+  "validation_only_selection": true,
+  "test_reference_poisoning_predictions_unchanged": true,
+  "feature_input_excludes_reference": true,
+  "raw_and_hybrid_common_rows": true,
+  "physical_audit": [
+    {
+      "method": "direct",
+      "scenes": 120,
+      "mean_physical_violation_fraction": 0.0978937728937729,
+      "scenes_with_physical_violation": 14
+    },
+    {
+      "method": "robust",
+      "scenes": 120,
+      "mean_physical_violation_fraction": 0.0984375,
+      "scenes_with_physical_violation": 13
+    },
+    {
+      "method": "shortest",
+      "scenes": 120,
+      "mean_physical_violation_fraction": 0.0984375,
+      "scenes_with_physical_violation": 13
+    },
+    {
+      "method": "weather",
+      "scenes": 120,
+      "mean_physical_violation_fraction": 0.0984375,
+      "scenes_with_physical_violation": 13
+    }
+  ],
+  "confidence_intervals": [
+    {
+      "variable": "wind_speed",
+      "block_length_days": 1,
+      "day_clusters": 55,
+      "replicates": 2000,
+      "improvement_mae_ci95": [
+        0.0,
+        0.0
+      ],
+      "improvement_pct_ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "variable": "wind_speed",
+      "block_length_days": 7,
+      "day_clusters": 55,
+      "replicates": 2000,
+      "improvement_mae_ci95": [
+        0.0,
+        0.0
+      ],
+      "improvement_pct_ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "variable": "gust",
+      "block_length_days": 1,
+      "day_clusters": 55,
+      "replicates": 2000,
+      "improvement_mae_ci95": [
+        0.6175351775834937,
+        0.8178369109493383
+      ],
+      "improvement_pct_ci95": [
+        38.58827455449028,
+        47.78169830547633
+      ]
+    },
+    {
+      "variable": "gust",
+      "block_length_days": 7,
+      "day_clusters": 55,
+      "replicates": 2000,
+      "improvement_mae_ci95": [
+        0.5732268452280479,
+        0.8553611553398291
+      ],
+      "improvement_pct_ci95": [
+        37.06066471538337,
+        48.37961541907492
+      ]
+    },
+    {
+      "variable": "rain",
+      "block_length_days": 1,
+      "day_clusters": 55,
+      "replicates": 2000,
+      "improvement_mae_ci95": [
+        0.0,
+        0.0
+      ],
+      "improvement_pct_ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "variable": "rain",
+      "block_length_days": 7,
+      "day_clusters": 55,
+      "replicates": 2000,
+      "improvement_mae_ci95": [
+        0.0,
+        0.0
+      ],
+      "improvement_pct_ci95": [
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "elapsed_seconds": 3.6508203000121284,
+  "limitations": [
+    "No new unseen holdout; historical Test has already been examined.",
+    "MAE is relative to ERA5-Seamless, not UAV sensor truth.",
+    "Day/block bootstrap does not establish inter-city or inter-season generalization.",
+    "Median-bias baseline is fitted only on Train; model artifacts remain unchanged."
+  ]
+}

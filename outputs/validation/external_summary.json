@@ -1,0 +1,269 @@
+{
+  "protocol": {
+    "frozen_at": "2026-10-27T02:09:40.041715+00:00",
+    "policies": [
+      "raw_hard",
+      "hybrid_hard",
+      "fixed_margin",
+      "legacy_budget",
+      "trajectory_no_observation",
+      "full",
+      "full_no_ai",
+      "full_static",
+      "full_unconditional"
+    ],
+    "months": [
+      "2026-01",
+      "2026-07"
+    ],
+    "hours_utc": [
+      0,
+      6
+    ],
+    "routes": [
+      [
+        [
+          2,
+          2
+        ],
+        [
+          18,
+          18
+        ]
+      ],
+      [
+        [
+          2,
+          18
+        ],
+        [
+          18,
+          2
+        ]
+      ]
+    ],
+    "profile": "demo_quad",
+    "height_m": 80,
+    "budget": 0.1,
+    "samples": 256,
+    "max_expansions": 1500,
+    "spatial": true,
+    "metrics": [
+      "completion",
+      "reference_exceeded_among_completed",
+      "reference_clear_completed_per_task",
+      "duration",
+      "energy",
+      "p95_seconds"
+    ],
+    "bootstrap": {
+      "unit": "UTC day",
+      "repetitions": 2000,
+      "seed": 2026
+    },
+    "observation_latency_minutes": 10,
+    "models_fitted_on": "2025 validation only",
+    "python": "3.11.5",
+    "hashes": {
+      "src/planner/risk_budget.py": "f66d8cc766d56d244bd4b59a330f1116100bc8a786be663e8a6f4460079bf36c",
+      "src/models/trajectory_scenarios.py": "7ae30a0d78378388bfd8fa4a265acacc045f81aff3ddd8d03baf92ac7c57e0dd",
+      "src/models/scenario_calibration.py": "52dfbb354e5a7c282964587ef2359708cf78fd6a6cc0aed11bc8fd077f48db18",
+      "scripts/evaluate_external_v2.py": "480758f750645edc07a14b115e24fac31a814bc9f4192e32c77ad881d2b16101",
+      "outputs/validation/models/trajectory_scenarios.joblib": "2929aedaf97332c1544a9929c69da16c190dfa86f4685b142aeffaf60df8dc81",
+      "config/uav_profiles.yaml": "b601a42688ca4c42b36f6868acd01d6ac08aca03b1184e33145223807210af0d"
+    }
+  },
+  "summary": [
+    {
+      "policy": "raw_hard",
+      "tasks": 248,
+      "completed": 218,
+      "reference_evaluated": 218,
+      "reference_exceeded": 27,
+      "reference_clear": 191,
+      "completion_rate": 0.8790322580645161,
+      "clear_completion_rate": 0.7701612903225806,
+      "mean_duration_s": 1008.4918045877824,
+      "mean_energy_wh": 61.630054724808915,
+      "p95_seconds": 0.15600000001722947
+    },
+    {
+      "policy": "hybrid_hard",
+      "tasks": 248,
+      "completed": 220,
+      "reference_evaluated": 220,
+      "reference_exceeded": 27,
+      "reference_clear": 193,
+      "completion_rate": 0.8870967741935484,
+      "clear_completion_rate": 0.7782258064516129,
+      "mean_duration_s": 1007.8088207013515,
+      "mean_energy_wh": 61.588316820638134,
+      "p95_seconds": 0.1559999999590218
+    },
+    {
+      "policy": "fixed_margin",
+      "tasks": 248,
+      "completed": 183,
+      "reference_evaluated": 183,
+      "reference_exceeded": 15,
+      "reference_clear": 168,
+      "completion_rate": 0.7379032258064516,
+      "clear_completion_rate": 0.6774193548387096,
+      "mean_duration_s": 981.501651221316,
+      "mean_energy_wh": 59.98065646352485,
+      "p95_seconds": 0.14100000000325963
+    },
+    {
+      "policy": "legacy_budget",
+      "tasks": 248,
+      "completed": 176,
+      "reference_evaluated": 176,
+      "reference_exceeded": 14,
+      "reference_clear": 162,
+      "completion_rate": 0.7096774193548387,
+      "clear_completion_rate": 0.6532258064516129,
+      "mean_duration_s": 967.7003047138307,
+      "mean_energy_wh": 59.137240843623,
+      "p95_seconds": 0.6085499999928278
+    },
+    {
+      "policy": "trajectory_no_observation",
+      "tasks": 248,
+      "completed": 172,
+      "reference_evaluated": 172,
+      "reference_exceeded": 14,
+      "reference_clear": 158,
+      "completion_rate": 0.6935483870967742,
+      "clear_completion_rate": 0.6370967741935484,
+      "mean_duration_s": 971.1544499825541,
+      "mean_energy_wh": 59.348327498933855,
+      "p95_seconds": 1.3167999999772284
+    },
+    {
+      "policy": "full",
+      "tasks": 248,
+      "completed": 151,
+      "reference_evaluated": 151,
+      "reference_exceeded": 4,
+      "reference_clear": 147,
+      "completion_rate": 0.6088709677419355,
+      "clear_completion_rate": 0.592741935483871,
+      "mean_duration_s": 940.1509866487221,
+      "mean_energy_wh": 57.4536714063108,
+      "p95_seconds": 1.0294500000367386
+    },
+    {
+      "policy": "full_no_ai",
+      "tasks": 248,
+      "completed": 147,
+      "reference_evaluated": 147,
+      "reference_exceeded": 4,
+      "reference_clear": 143,
+      "completion_rate": 0.592741935483871,
+      "clear_completion_rate": 0.5766129032258065,
+      "mean_duration_s": 973.0178729882123,
+      "mean_energy_wh": 59.46220334927965,
+      "p95_seconds": 1.2387000000104291
+    },
+    {
+      "policy": "full_static",
+      "tasks": 248,
+      "completed": 161,
+      "reference_evaluated": 161,
+      "reference_exceeded": 6,
+      "reference_clear": 155,
+      "completion_rate": 0.6491935483870968,
+      "clear_completion_rate": 0.625,
+      "mean_duration_s": 951.1764340536591,
+      "mean_energy_wh": 58.127448747723626,
+      "p95_seconds": 1.9666500000021157
+    },
+    {
+      "policy": "full_unconditional",
+      "tasks": 248,
+      "completed": 146,
+      "reference_evaluated": 146,
+      "reference_exceeded": 4,
+      "reference_clear": 142,
+      "completion_rate": 0.5887096774193549,
+      "clear_completion_rate": 0.5725806451612904,
+      "mean_duration_s": 940.3043364657678,
+      "mean_energy_wh": 57.46304278401913,
+      "p95_seconds": 0.6451500000111985
+    }
+  ],
+  "paired_clear_completion": {
+    "raw_hard": {
+      "clear_completion_delta": -0.1774193548387097,
+      "day_bootstrap_95": [
+        -0.23790322580645162,
+        -0.125
+      ],
+      "day_clusters": 62
+    },
+    "hybrid_hard": {
+      "clear_completion_delta": -0.18548387096774194,
+      "day_bootstrap_95": [
+        -0.24596774193548387,
+        -0.13306451612903225
+      ],
+      "day_clusters": 62
+    },
+    "fixed_margin": {
+      "clear_completion_delta": -0.0846774193548387,
+      "day_bootstrap_95": [
+        -0.13306451612903225,
+        -0.036290322580645164
+      ],
+      "day_clusters": 62
+    },
+    "legacy_budget": {
+      "clear_completion_delta": -0.06048387096774194,
+      "day_bootstrap_95": [
+        -0.11290322580645161,
+        -0.012096774193548387
+      ],
+      "day_clusters": 62
+    },
+    "trajectory_no_observation": {
+      "clear_completion_delta": -0.04435483870967742,
+      "day_bootstrap_95": [
+        -0.0967741935483871,
+        0.0
+      ],
+      "day_clusters": 62
+    },
+    "full": {
+      "clear_completion_delta": 0.0,
+      "day_bootstrap_95": [
+        0.0,
+        0.0
+      ],
+      "day_clusters": 62
+    },
+    "full_no_ai": {
+      "clear_completion_delta": 0.016129032258064516,
+      "day_bootstrap_95": [
+        -0.016129032258064516,
+        0.04435483870967742
+      ],
+      "day_clusters": 62
+    },
+    "full_static": {
+      "clear_completion_delta": -0.03225806451612903,
+      "day_bootstrap_95": [
+        -0.06451612903225806,
+        -0.004032258064516129
+      ],
+      "day_clusters": 62
+    },
+    "full_unconditional": {
+      "clear_completion_delta": 0.020161290322580645,
+      "day_bootstrap_95": [
+        -0.04032258064516129,
+        0.07258064516129033
+      ],
+      "day_clusters": 62
+    }
+  }
+}

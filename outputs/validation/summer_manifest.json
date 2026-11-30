@@ -1,0 +1,20 @@
+{
+  "period": "summer",
+  "rows": 27648,
+  "start": "2026-06-30 00:00:00+00:00",
+  "end": "2026-07-31 23:00:00+00:00",
+  "sha256": "189e579a1920760f14180956ba5d4bc22e86212c6f4acf72e181f2a2e19b1201",
+  "reference": "ERA5 regional wind/rain plus ZSHC point-observed visibility",
+  "raw": {
+    "data\\raw\\external_v2\\summer\\forecast\\forecast_2026-06-30_2026-06-30_08321a16f84802d12474.json": "86029a766678ff701b580779292f400833821f5501152917a9b34dff5574000d",
+    "data\\raw\\external_v2\\summer\\forecast\\forecast_2026-06-30_2026-06-30_08321a16f84802d12474.request.json": "d7416d9a9b9d3a1172d5a03bf887911e119745e39112e15954ae98c002630211",
+    "data\\raw\\external_v2\\summer\\forecast\\forecast_2026-07-01_2026-07-31_62e445ba49d3a82ee697.json": "f9f665a80ce3276c965fc3455c19bc29ab5f7fa4d356e37d0ee3b98aefa8d778",
+    "data\\raw\\external_v2\\summer\\forecast\\forecast_2026-07-01_2026-07-31_62e445ba49d3a82ee697.request.json": "5aa1339c7183f07993be3ab215185e4b8019cad9de91b3559c5390c449bd33df",
+    "data\\raw\\external_v2\\summer\\reference\\era5_2026-06-30_2026-06-30_b2627598d10ed3b1fecb.json": "3afae59b6ba40ce4c3ec1e270f28960c594d542d1f7c59e07bd46232dbd2c6e6",
+    "data\\raw\\external_v2\\summer\\reference\\era5_2026-06-30_2026-06-30_b2627598d10ed3b1fecb.request.json": "aecc6ae1dc2ccfbd92d86dfb5878ee3e3fd045dc1ab9c9b08fc7a28256439af3",
+    "data\\raw\\external_v2\\summer\\reference\\era5_2026-07-01_2026-07-31_fb8c483c12ea388ceae2.json": "eb975dc25b8c756947e944a38630a47f2721898c530ccc7593ac81faf2fc1cba",
+    "data\\raw\\external_v2\\summer\\reference\\era5_2026-07-01_2026-07-31_fb8c483c12ea388ceae2.request.json": "281b95bc5d93c37c1a73d78b708c03f740b562878cc7459093eec5885ac6788a",
+    "data\\raw\\external_v2\\summer\\reference\\iem_metar\\ZSHC_2026-06-30_2026-08-01_fcbab1645e5d403ad0af.csv": "42faa0f2247a41cf03e3b7f51e655cf4df7aaf894d1da2a203884e49ec6e96b7",
+    "data\\raw\\external_v2\\summer\\reference\\iem_metar\\ZSHC_2026-06-30_2026-08-01_fcbab1645e5d403ad0af.request.json": "1c730d7865e1bd920a2d8f2a57884045332789ac6e7cef4b0ef058e061bd1390"
+  }
+}

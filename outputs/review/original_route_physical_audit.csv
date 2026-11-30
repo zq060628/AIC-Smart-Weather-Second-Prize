@@ -1,0 +1,5 @@
+method,scenes,mean_physical_violation_fraction,scenes_with_physical_violation
+direct,120,0.0978937728937729,14
+robust,120,0.0984375,13
+shortest,120,0.0984375,13
+weather,120,0.0984375,13

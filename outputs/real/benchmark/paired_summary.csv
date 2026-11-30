@@ -1,0 +1,3 @@
+method,paired_n,risk_reduction_pct_mean,risk_reduction_pct_median,risk_reduction_pct_std,risk_reduction_pct_iqr,distance_increase_pct_mean,distance_increase_pct_median,distance_increase_pct_std,distance_increase_pct_iqr,max_risk_reduction_pct_mean,max_risk_reduction_pct_median,max_risk_reduction_pct_std,max_risk_reduction_pct_iqr
+robust,120,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+weather,120,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0

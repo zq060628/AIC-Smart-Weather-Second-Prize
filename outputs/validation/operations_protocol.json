@@ -1,0 +1,39 @@
+{
+  "created_at": "2026-10-27T02:20:29.625632+00:00",
+  "aircraft": "mavic3e_inspection",
+  "task": "inspection transfer",
+  "endpoints": [
+    [
+      6,
+      6
+    ],
+    [
+      14,
+      14
+    ]
+  ],
+  "months": [
+    "2026-01",
+    "2026-07"
+  ],
+  "hours": [
+    0,
+    6
+  ],
+  "stability_days": [
+    5,
+    15,
+    25
+  ],
+  "stability_updates_hours": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "stability_budget": 0.2,
+  "interpretation": "weather-update decisions before execution; fixed endpoints, not real flight telemetry",
+  "script_sha256": "89fbc0e51ba6df39bc25c1fb2aff83a325411d707d89a587306518943b259a9e"
+}

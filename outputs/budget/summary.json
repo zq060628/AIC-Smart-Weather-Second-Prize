@@ -1,0 +1,102 @@
+{
+  "protocol": {
+    "scope": "development replay; previously inspected historical dates",
+    "hours": [
+      0,
+      6,
+      12,
+      18,
+      24,
+      30,
+      36,
+      42,
+      86,
+      240,
+      420
+    ],
+    "policies": [
+      "weighted",
+      "budget_05",
+      "budget_10",
+      "budget_20",
+      "budget_10_static"
+    ],
+    "altitude_m": 80,
+    "spatial_weather": true,
+    "profile": "demo_quad",
+    "reference": "ERA5/METAR regional reference, no shared terrain correction",
+    "source_hashes": {
+      "src/planner/risk_budget.py": "5f9d2487ebe50428e3710b49604ea189688d466a34976b90a7b0af302e73ae23",
+      "api/adapters/budget_service.py": "62fe552748d7fb966d66a4d456cdf57df930d4e7fc672a5f71307688b3b12a5b",
+      "src/models/scenario_calibration.py": "52dfbb354e5a7c282964587ef2359708cf78fd6a6cc0aed11bc8fd077f48db18",
+      "outputs/budget/models/conditional_scenarios.joblib": "75a7b2512a5143c881ff22e2633c5e65dc5d118f494a04a7f22e8bfbd9d10a07"
+    }
+  },
+  "summary": [
+    {
+      "policy": "weighted",
+      "cases": 11,
+      "planned": 9,
+      "budget_violations": 3,
+      "reference_exceeded": 1,
+      "mean_duration_s": 1173.6968648481704,
+      "median_runtime_s": 0.09399999998277053
+    },
+    {
+      "policy": "budget_05",
+      "cases": 11,
+      "planned": 6,
+      "budget_violations": 0,
+      "reference_exceeded": 1,
+      "mean_duration_s": 1113.8751811445316,
+      "median_runtime_s": 0.10899999999674037
+    },
+    {
+      "policy": "budget_10",
+      "cases": 11,
+      "planned": 7,
+      "budget_violations": 0,
+      "reference_exceeded": 1,
+      "mean_duration_s": 1107.5727752387602,
+      "median_runtime_s": 0.09399999998277053
+    },
+    {
+      "policy": "budget_20",
+      "cases": 11,
+      "planned": 8,
+      "budget_violations": 0,
+      "reference_exceeded": 1,
+      "mean_duration_s": 1140.7231863802406,
+      "median_runtime_s": 0.10899999999674037
+    },
+    {
+      "policy": "budget_10_static",
+      "cases": 11,
+      "planned": 7,
+      "budget_violations": 0,
+      "reference_exceeded": 1,
+      "mean_duration_s": 1096.859891845824,
+      "median_runtime_s": 0.09299999999348074
+    }
+  ],
+  "stability": {
+    "always": {
+      "adopted_changes": 0,
+      "feasible_updates": 6
+    },
+    "stable": {
+      "adopted_changes": 0,
+      "feasible_updates": 6
+    }
+  },
+  "controlled_corridor_stability": {
+    "always": {
+      "adopted_changes": 5,
+      "feasible_updates": 6
+    },
+    "stable": {
+      "adopted_changes": 1,
+      "feasible_updates": 6
+    }
+  }
+}

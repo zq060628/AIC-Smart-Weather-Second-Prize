@@ -1,0 +1,57 @@
+version: local_field_v04_physics_inspired
+status: development
+purpose: test physically interpretable spatial differentiation; not calibrated local truth
+
+static_features:
+  dem:
+    provider: aws_registry_terrain_tiles
+    encoding: terrarium
+    zoom: 13
+    cache_dir: data/raw/spatial/dem_terrarium
+  osm:
+    provider: openstreetmap_overpass
+    endpoints:
+      - https://z.overpass-api.de/api/interpreter
+      - https://overpass.kumi.systems/api/interpreter
+      - https://overpass-api.de/api/interpreter
+    natural_query_tiles: [1, 2]
+    cache_dir: data/raw/spatial/osm
+    building_density_radius_m: 750
+    default_building_footprint_m2: 150
+    default_building_height_m: 12
+    assumed_floor_height_m: 3.2
+  output: data/processed/spatial/local_static_features.parquet
+
+roughness_length_m:
+  water: 0.0002
+  open: 0.03
+  farmland: 0.05
+  grass: 0.03
+  forest: 1.0
+  urban: 0.8
+  industrial: 0.6
+
+localization:
+  reference_roughness_m: 0.10
+  terrain_alpha: 0.12
+  terrain_slope_scale: 0.06
+  terrain_factor_bounds: [0.85, 1.15]
+  roughness_factor_bounds: [0.75, 1.15]
+  combined_factor_bounds: [0.65, 1.35]
+  urban_shelter_strength: 0.10
+  gust_turbulence_strength: 0.35
+  uncertainty_slope_strength: 0.40
+  uncertainty_building_strength: 0.60
+  uncertainty_height_imputation_strength: 0.25
+  factor_status: assumed physics-inspired parameters; not fitted on Test
+
+validation:
+  primary_success_criteria:
+    - deterministic and reproducible static feature field
+    - non-zero spatial variance with documented provenance
+    - physically bounded wind adjustment factors
+    - stable route differentiation reported without requiring positive benefit
+  prohibited_claims:
+    - independent high-resolution local-wind validation
+    - CFD-equivalent urban flow simulation
+    - measured building heights where OSM height tags are absent

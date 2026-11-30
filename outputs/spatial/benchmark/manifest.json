@@ -1,0 +1,81 @@
+{
+  "created_at": "2026-10-07T13:35:21.630726+00:00",
+  "version": "spatial_v04_physics_inspired",
+  "data_mode": "REAL_HISTORICAL_WITH_MODEL_ASSISTED_LOCALIZATION",
+  "dataset_sha256": "2d2a5207e3dfdafa75750d5cf05fb2f79592dfc0e6eb995dfaf4df743c5d69de",
+  "static_feature_sha256": "53a5fb61e8176d8ad10f90c95cb6d443976cc353e167614a4a3e624c7fce3f33",
+  "models_by_target": {
+    "wind_speed": "raw",
+    "gust": "temporal_lightgbm",
+    "rain": "raw"
+  },
+  "model_sha256": "68131bd6a5315434e4b941921fc4511d585cac26259a27c9d446e40c77d67fc0",
+  "selection_partition": "validation",
+  "test_labels_used_for_model_or_parameters": false,
+  "days": 30,
+  "scene_count": 120,
+  "method_rows": 480,
+  "date_range": {
+    "start": "2025-11-07",
+    "end": "2025-12-06"
+  },
+  "departure_hour_utc": 6,
+  "methods": [
+    "direct",
+    "shortest",
+    "weather",
+    "robust"
+  ],
+  "paired_summary": [
+    {
+      "method": "weather",
+      "paired_n": 120,
+      "paired_day_blocks": 30,
+      "differentiated_path_count": 59,
+      "differentiated_path_rate": 0.49166666666666664,
+      "risk_reduction_pct_mean": 22.101314824843097,
+      "risk_reduction_pct_median": 0.0,
+      "risk_reduction_pct_std": 24.67912294375892,
+      "risk_reduction_pct_iqr": 50.12661392175911,
+      "distance_increase_pct_mean": 4.357871854133604,
+      "distance_increase_pct_median": 0.0,
+      "distance_increase_pct_std": 4.851786426236999,
+      "distance_increase_pct_iqr": 10.355339059327374,
+      "max_risk_reduction_pct_mean": 12.813142575369602,
+      "max_risk_reduction_pct_median": 0.0,
+      "max_risk_reduction_pct_std": 16.012725167652178,
+      "max_risk_reduction_pct_iqr": 28.979790124339473
+    },
+    {
+      "method": "robust",
+      "paired_n": 120,
+      "paired_day_blocks": 30,
+      "differentiated_path_count": 71,
+      "differentiated_path_rate": 0.5916666666666667,
+      "risk_reduction_pct_mean": 22.841556802321016,
+      "risk_reduction_pct_median": 18.138331501267874,
+      "risk_reduction_pct_std": 22.73078123192753,
+      "risk_reduction_pct_iqr": 48.04117701839962,
+      "distance_increase_pct_mean": 4.422592723254402,
+      "distance_increase_pct_median": 5.177669529663698,
+      "distance_increase_pct_std": 4.368146656578342,
+      "distance_increase_pct_iqr": 10.355339059327374,
+      "max_risk_reduction_pct_mean": 13.990455637070504,
+      "max_risk_reduction_pct_median": 8.637546273762215,
+      "max_risk_reduction_pct_std": 15.126878062973942,
+      "max_risk_reduction_pct_iqr": 26.675284187658498
+    }
+  ],
+  "bootstrap_resampling_unit": "UTC date",
+  "planner_receives_reference": false,
+  "reference_loaded_for_evaluation_after_route_freeze": true,
+  "localization_parameters_fixed_before_route_backtest": true,
+  "independent_high_resolution_local_truth": false,
+  "limitations": [
+    "The same assumed physics-inspired static localization is applied to independent forecast and reference backgrounds.",
+    "Localized reference fields are not observations and cannot establish real local-wind accuracy or causal route benefit.",
+    "OSM completeness varies; most building footprints and heights use documented proxies/defaults.",
+    "Fixed altitude and departure-time snapshot only; simulated mission endpoints.",
+    "Risk-score exceedance frequency is not accident probability."
+  ]
+}

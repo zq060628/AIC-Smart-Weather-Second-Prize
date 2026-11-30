@@ -1,0 +1,25 @@
+project:
+  name: 智航云盾 AeroWeather
+  version: 0.2.0
+  technical_name: 面向低空飞行的可解释概率气象风险评估与动态航线规划
+demo:
+  latitude: 30.25
+  longitude: 120.15
+  grid_size: 25
+  cell_size_m: 200
+  start_time: '2026-10-06T06:00:00Z'
+risk:
+  weights: {wind: 0.2, crosswind: 0.2, gust: 0.25, rain: 0.2, visibility: 0.15}
+  critical: 0.85
+planner:
+  risk_weight: 6.0
+  energy_weight: 0.3
+  time_weight: 0.2
+  replan_threshold: 0.45
+  uncertainty_weight: 4.0
+  replan_probability: 0.25
+uncertainty:
+  samples: 64
+  seed: 42
+  interval: [0.05, 0.95]
+  measure: std

@@ -1,0 +1,56 @@
+{
+  "dem_source": "AWS Terrain Tiles / Terrarium",
+  "osm_source": "OpenStreetMap Overpass",
+  "osm_raw_files": [
+    "data\\raw\\spatial\\osm\\overpass_e11716ee059c404693ae.json",
+    "data\\raw\\spatial\\osm\\overpass_612138b206b7338b9a85.json",
+    "data\\raw\\spatial\\osm\\overpass_3322db6b5136de009af9.json",
+    "data\\raw\\spatial\\osm\\overpass_93e5a85a1454e5e7be36.json",
+    "data\\raw\\spatial\\osm\\overpass_5a19736ec7cebf2e9e85.json"
+  ],
+  "osm_download_attempts": [],
+  "osm_primary_endpoint": "https://z.overpass-api.de/api/interpreter",
+  "osm_cache_reused": true,
+  "osm_elements": 16471,
+  "building_count": 13674,
+  "landcover_polygon_count": 2591,
+  "building_height_known_area_fraction": 0.04909089910096946,
+  "building_footprint_geometry_fraction": 0.028514634676044943,
+  "building_footprint_proxy": "150 m2 per centre when geometry unavailable",
+  "assumed_default_height_m": 12,
+  "grid_rows": 441,
+  "created_at": "2026-10-07T13:16:27.328159+00:00",
+  "feature_file": "D:\\Jupyter\\oder\\AIC\\data\\processed\\spatial\\local_static_features.parquet",
+  "feature_sha256": "53a5fb61e8176d8ad10f90c95cb6d443976cc353e167614a4a3e624c7fce3f33",
+  "config_sha256": "2ae75081e78379ba6d232f816f5f6a2219e3472758454d78540e02a84025f05e",
+  "osm_raw_sha256": {
+    "data\\raw\\spatial\\osm\\overpass_e11716ee059c404693ae.json": "e856d98c9f8267f0aefdbc37fba918842e95c2f9d3e63bdea94e032df3c459b8",
+    "data\\raw\\spatial\\osm\\overpass_612138b206b7338b9a85.json": "19d0e2a1e687feb76015c441960b677b02c3078561b03e577ac8dcf32636f5ac",
+    "data\\raw\\spatial\\osm\\overpass_3322db6b5136de009af9.json": "803bdcac9361e964382b4e6a3911343a489257e45fcdcbc92f57df5cd4012163",
+    "data\\raw\\spatial\\osm\\overpass_93e5a85a1454e5e7be36.json": "f54c66452748fa71590f66bd3bf66a13cae80467e123bb69a31dd3b283722bd4",
+    "data\\raw\\spatial\\osm\\overpass_5a19736ec7cebf2e9e85.json": "c73a49302cb163438c9c0f7faa8f5ab5acba751392e741cf1b6b730c861d4c42"
+  },
+  "elevation_range_m": [
+    2.87109375,
+    271.0
+  ],
+  "building_density_range": [
+    0.0,
+    0.06749498376739525
+  ],
+  "roughness_classes": {
+    "open": 197,
+    "urban": 196,
+    "industrial": 15,
+    "forest": 14,
+    "grass": 13,
+    "water": 5,
+    "farmland": 1
+  },
+  "limitations": [
+    "OSM building completeness and height tags vary.",
+    "Building footprint area uses the configured proxy where only an OSM centre was downloaded.",
+    "Missing building height uses an explicit assumed default.",
+    "Static features do not constitute observed local wind."
+  ]
+}

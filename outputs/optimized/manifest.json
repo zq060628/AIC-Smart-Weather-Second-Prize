@@ -1,0 +1,12 @@
+{
+  "version": "optimized_v1",
+  "dataset_sha256": "2d2a5207e3dfdafa75750d5cf05fb2f79592dfc0e6eb995dfaf4df743c5d69de",
+  "scenarios": 120,
+  "policy_method_records": 1920,
+  "elapsed_seconds": 51.70048850000603,
+  "parameter_search": false,
+  "reference_used_for_planning": false,
+  "evaluation_status": "post-review ablation on previously inspected Test; not a new holdout",
+  "limitation": "admissible means declared forecast envelope only; visibility is assumed and UAV limits uncalibrated",
+  "metrics_note": "rejection counts must accompany violation rates to expose coverage tradeoffs"
+}

@@ -1,0 +1,76 @@
+{
+  "created_at": "2026-10-07T02:39:29.355112+00:00",
+  "dataset": "data\\processed\\paired\\real_weather_pairs.parquet",
+  "dataset_sha256": "2d2a5207e3dfdafa75750d5cf05fb2f79592dfc0e6eb995dfaf4df743c5d69de",
+  "data_mode": "REAL_HISTORICAL",
+  "forecast_source": "Open-Meteo Previous Runs best_match fixed +24h",
+  "reference_source": "ERA5-Seamless reanalysis + ZSHC METAR visibility",
+  "model": "raw",
+  "model_version": "real_models_v1",
+  "dataset_version": "real_hangzhou_mvp_v1",
+  "risk_model_version": "continuous_risk_v0.2",
+  "residual_calibration_version": "real_empirical_joint_bootstrap_by_altitude_v1",
+  "days": 30,
+  "scene_count": 120,
+  "method_rows": 480,
+  "date_range": {
+    "start": "2025-11-07",
+    "end": "2025-12-06"
+  },
+  "departure_hour_utc": 6,
+  "altitudes_m": [
+    60,
+    80,
+    100,
+    120
+  ],
+  "methods": [
+    "direct",
+    "shortest",
+    "weather",
+    "robust"
+  ],
+  "paired_summary": [
+    {
+      "method": "robust",
+      "paired_n": 120,
+      "risk_reduction_pct_mean": 0.0,
+      "risk_reduction_pct_median": 0.0,
+      "risk_reduction_pct_std": 0.0,
+      "risk_reduction_pct_iqr": 0.0,
+      "distance_increase_pct_mean": 0.0,
+      "distance_increase_pct_median": 0.0,
+      "distance_increase_pct_std": 0.0,
+      "distance_increase_pct_iqr": 0.0,
+      "max_risk_reduction_pct_mean": 0.0,
+      "max_risk_reduction_pct_median": 0.0,
+      "max_risk_reduction_pct_std": 0.0,
+      "max_risk_reduction_pct_iqr": 0.0
+    },
+    {
+      "method": "weather",
+      "paired_n": 120,
+      "risk_reduction_pct_mean": 0.0,
+      "risk_reduction_pct_median": 0.0,
+      "risk_reduction_pct_std": 0.0,
+      "risk_reduction_pct_iqr": 0.0,
+      "distance_increase_pct_mean": 0.0,
+      "distance_increase_pct_median": 0.0,
+      "distance_increase_pct_std": 0.0,
+      "distance_increase_pct_iqr": 0.0,
+      "max_risk_reduction_pct_mean": 0.0,
+      "max_risk_reduction_pct_median": 0.0,
+      "max_risk_reduction_pct_std": 0.0,
+      "max_risk_reduction_pct_iqr": 0.0
+    }
+  ],
+  "planner_receives_reference": false,
+  "reference_loaded_for_evaluation_after_route_freeze": true,
+  "limitations": [
+    "Simulated mission endpoints; no real logistics route or flight operation.",
+    "Departure-time snapshot only; no segment-arrival weather or altitude-switch search.",
+    "ERA5 reference is reanalysis, not UAV observation; 120 m wind is extrapolated.",
+    "Forecast visibility is assumed 10000 m; reference visibility is one METAR station broadcast spatially.",
+    "Risk exceedance frequency is a model score frequency, not accident probability."
+  ]
+}

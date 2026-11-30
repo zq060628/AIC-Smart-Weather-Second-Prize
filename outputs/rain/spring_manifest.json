@@ -1,0 +1,20 @@
+{
+  "period": "spring",
+  "rows": 26784,
+  "start": "2026-03-31 00:00:00+00:00",
+  "end": "2026-04-30 23:00:00+00:00",
+  "sha256": "1bf376dda59a76ff57c46351d0507f70bacfdc8f3fe48346650257090030dcc0",
+  "reference": "ERA5 regional wind/rain plus ZSHC point-observed visibility",
+  "raw": {
+    "data\\raw\\external_v2\\spring\\forecast\\forecast_2026-03-31_2026-03-31_75a941a4ce7eee59fc2b.json": "602203279a8cf4a6d87191177eb82ad95a8b55d1f46cb340ddb070d806b7a8ab",
+    "data\\raw\\external_v2\\spring\\forecast\\forecast_2026-03-31_2026-03-31_75a941a4ce7eee59fc2b.request.json": "5dfc4c9c096fc1c84bd73359523aabe223c4f4d46c15c64990a2108b697e219f",
+    "data\\raw\\external_v2\\spring\\forecast\\forecast_2026-04-01_2026-04-30_72933f476f35256b4ab9.json": "2f74737ed2155842e2d5fed0dc5b18a62527ab000d0c7bb13683c26539cfa991",
+    "data\\raw\\external_v2\\spring\\forecast\\forecast_2026-04-01_2026-04-30_72933f476f35256b4ab9.request.json": "d1c9876af1c539ec35d3f322b713e048cb227c140d5c532fe564036a2ffae40b",
+    "data\\raw\\external_v2\\spring\\reference\\era5_2026-03-31_2026-03-31_52b5b30825821cc61f84.json": "6ca97942d73b470b00388d0f3101bdba318ebc4db24d5a94fbb1e580ffdd1d77",
+    "data\\raw\\external_v2\\spring\\reference\\era5_2026-03-31_2026-03-31_52b5b30825821cc61f84.request.json": "19fa7cb6c57f154533332bd7d646a02f24e060caa5af76da57dcac5f70213bd7",
+    "data\\raw\\external_v2\\spring\\reference\\era5_2026-04-01_2026-04-30_98cdc9abc99390177301.json": "f2df1073e6504b3826d348d15cefc7c28b3955f2f726157ed21d6597a0486968",
+    "data\\raw\\external_v2\\spring\\reference\\era5_2026-04-01_2026-04-30_98cdc9abc99390177301.request.json": "7d12297dcf6e701ffd6c678ae8e5b68af25be91a61c75145b956588af845d156",
+    "data\\raw\\external_v2\\spring\\reference\\iem_metar\\ZSHC_2026-03-31_2026-05-01_306f9a1c905fcf68e5db.csv": "7e35f8d15245908e359a4bb479468d9abb3551e348ea97a755bc43dac49d35b4",
+    "data\\raw\\external_v2\\spring\\reference\\iem_metar\\ZSHC_2026-03-31_2026-05-01_306f9a1c905fcf68e5db.request.json": "9fb47e52a037986605341a79255fdea7788750ae756d737091f07d59aac5d721"
+  }
+}

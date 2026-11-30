@@ -1,0 +1,13 @@
+{
+  "label": "REAL BACKGROUND + MODEL-ASSISTED LOCALIZATION (NOT LOCAL-WIND TRUTH)",
+  "figures": [
+    "FigV04_01_static_spatial_features.png",
+    "FigV04_02_route_differentiation.png",
+    "FigV04_03_30day_spatial_backtest.png"
+  ],
+  "representative": {
+    "scene_id": "20251107T0600Z_h60",
+    "selection_rule": "first chronological scene where Robust differs from Shortest"
+  },
+  "prohibited_claim": "Figures do not validate independent high-resolution local wind or real flight safety benefit."
+}

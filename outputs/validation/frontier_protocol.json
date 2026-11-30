@@ -1,0 +1,39 @@
+{
+  "scope": "post-evaluation budget sensitivity; no fitting or default-policy selection",
+  "budgets": [
+    0.05,
+    0.2,
+    0.3
+  ],
+  "months": [
+    "2026-01",
+    "2026-07"
+  ],
+  "hours_utc": [
+    0,
+    6
+  ],
+  "routes": [
+    [
+      [
+        2,
+        2
+      ],
+      [
+        18,
+        18
+      ]
+    ],
+    [
+      [
+        2,
+        18
+      ],
+      [
+        18,
+        2
+      ]
+    ]
+  ],
+  "default_budget_unchanged": 0.1
+}

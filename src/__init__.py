@@ -1,0 +1,1 @@
+"""AeroWeather core package."""

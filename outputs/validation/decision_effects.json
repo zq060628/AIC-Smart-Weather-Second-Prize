@@ -1,0 +1,11 @@
+{
+  "reference_exceedance_per_task_delta": -0.04032258064516129,
+  "day_bootstrap_95": [
+    -0.07258064516129033,
+    -0.008064516129032258
+  ],
+  "full_accepted_exceedance": 0.026490066225165563,
+  "legacy_accepted_exceedance": 0.07954545454545454,
+  "utility_break_even": "25 additional rejected tasks / 10 fewer reference exceedances = 2.5",
+  "interpretation": "full policy preferable under cost = rejected + penalty*reference_exceeded when penalty > 2.5"
+}
